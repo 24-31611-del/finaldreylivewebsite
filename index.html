@@ -1,0 +1,178 @@
+<!doctype html>   
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Project-A</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,400;0,700;0,900;1,700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./index.css" />
+  </head>
+  <body>
+    <div class="viewport-fit">
+    <main class="site-root">
+      <nav class="nav">
+        <a class="nav-item nav-brand" href="#home">DREYGDN<span class="nav-brand-sub">DEVELOPER</span></a>
+        <a class="nav-item nav-home" href="#home">HOME</a>
+        <a class="nav-item nav-about" href="#about">ABOUT</a>
+        <a class="nav-item nav-projects" href="#projects">PROJECTS</a>
+        <a class="nav-item nav-contact" href="#contact">CONTACT</a>
+      </nav>
+
+      <section class="frame frame-home" id="home">
+        <h1 class="hero-title">PROJECT-A</h1>
+        <div class="hero-tagline">
+          <div class="hero-tag hero-build">Build.</div>
+          <div class="hero-tag hero-fix">Fix.</div>
+          <div class="hero-tag hero-improve">Improve.</div>
+        </div>
+        <a class="home-learn-link" href="#more-about-me">Learn About Me</a>
+      </section>
+
+      <section class="frame frame-about" id="about">
+        <div class="about-video">
+          <button class="about-play" type="button" aria-label="Play introduction video">
+            <span class="about-play-icon">▶</span>
+          </button>
+          <p class="about-video-title">Project-A Overview</p>
+        </div>
+      </section>
+
+      <section class="frame frame-more-about" id="more-about-me">
+        <div class="more-about-title">Hi, I am Andrey</div>
+        <div class="more-about-heading">LEARN ABOUT ME</div>
+        <div class="more-about-photo"></div>
+        <div class="more-about-body">
+          I am a tech-focused individual with skills in troubleshooting, coding, and hardware
+          fundamentals. I specialize in diagnosing and resolving technical issues efficiently,
+          ensuring systems run smoothly and reliably.
+          <br /><br />
+          With a foundation in coding, I can develop and improve solutions, while my hardware
+          knowledge allows me to understand and work with physical components effectively. I
+          approach every problem with a logical, hands-on mindset and a focus on practical results.
+          <br /><br />
+          I am continuously learning and adapting to new technologies to strengthen my skills and
+          deliver better solutions.
+        </div>
+      </section>
+
+      <section class="frame frame-projects" id="projects">
+        <div class="projects-showcase"></div>
+        <p class="projects-kicker">Selected Work</p>
+        <div class="projects-title">Projects</div>
+        <a class="projects-item projects-item-1" href="#example-project">Troubleshooting</a>
+        <a class="projects-item projects-item-2" href="#example-project">Hardware Basics</a>
+        <a class="projects-item projects-item-3" href="#example-project">Coding</a>
+        <div class="projects-line projects-line-1"></div>
+        <div class="projects-line projects-line-2"></div>
+      </section>
+
+      <section class="frame frame-example" id="example-project">
+        <div class="example-image"></div>
+        <div class="example-title">Troubleshooting</div>
+        <div class="example-body">
+          This project aims to identify, analyze, and resolve common system or technical issues
+          using a structured troubleshooting approach. It focuses on diagnosing problems, finding
+          root causes, and applying effective solutions. The outcome is a simple troubleshooting
+          guide or process that improves efficiency, reduces downtime, and ensures reliable
+          operation.
+        </div>
+        <a class="example-cta" href="#contact"><span class="example-cta-text">Interested?</span></a>
+      </section>
+
+      <section class="frame frame-contact" id="contact">
+        <div class="contact-title">I’m Here — Message or Call me</div>
+
+        <div class="contact-card">
+          <div class="contact-emails">gadnanan@gmail.com<br />andrey@gmail.com</div>
+          <div class="contact-phone">63+ 9947244935</div>
+          <a class="contact-dot contact-dot-1" href="#" aria-label="Facebook"><span>FB</span></a>
+          <a class="contact-dot contact-dot-2" href="#" aria-label="Instagram"><span>IG</span></a>
+          <a class="contact-dot contact-dot-3" href="#" aria-label="X"><span>X</span></a>
+          <a class="contact-dot contact-dot-4" href="#" aria-label="YouTube"><span>YT</span></a>
+        </div>
+
+        <form class="contact-form" autocomplete="on">
+          <label class="sr-only" for="contact-name">Name</label>
+          <input class="contact-input contact-input-name" id="contact-name" name="name" placeholder="(Name)" />
+          <div class="contact-line contact-line-1"></div>
+
+          <label class="sr-only" for="contact-phone">Phone</label>
+          <input
+            class="contact-input contact-input-phone"
+            id="contact-phone"
+            name="phone"
+            type="tel"
+            placeholder="(Phone)*"
+          />
+          <div class="contact-line contact-line-2"></div>
+
+          <label class="sr-only" for="contact-email">Email</label>
+          <input
+            class="contact-input contact-input-email"
+            id="contact-email"
+            name="email"
+            type="email"
+            placeholder="(Email)"
+          />
+          <div class="contact-line contact-line-3"></div>
+
+          <label class="sr-only" for="contact-message">Your Message</label>
+          <textarea
+            class="contact-input contact-input-message"
+            id="contact-message"
+            name="message"
+            placeholder="(Your Message)"
+          ></textarea>
+          <div class="contact-line contact-line-4"></div>
+          <button class="contact-submit" type="submit">Submit</button>
+        </form>
+      </section>
+    </main>
+    </div>
+
+    <script>
+      (() => {
+        const DESIGN_W = 1440;
+        const DESIGN_H = 1024;
+
+        function updateViewportScale() {
+          const vv = window.visualViewport;
+          const vw = vv?.width ?? window.innerWidth;
+          const vh = vv?.height ?? window.innerHeight;
+          const s = Math.min(1, vw / DESIGN_W, vh / DESIGN_H);
+          document.documentElement.style.setProperty("--layout-scale", String(s));
+        }
+
+        window.addEventListener("resize", updateViewportScale);
+        window.visualViewport?.addEventListener("resize", updateViewportScale);
+        updateViewportScale();
+
+        const frames = Array.from(document.querySelectorAll(".frame"));
+        const navLinks = Array.from(document.querySelectorAll(".nav .nav-item"));
+
+        function setActive() {
+          const hash = window.location.hash || "#home";
+
+          frames.forEach((frame) => {
+            frame.classList.toggle("is-visible", "#" + frame.id === hash);
+          });
+
+          navLinks.forEach((link) => {
+            const isActive = link.getAttribute("href") === hash;
+            link.classList.toggle("is-active", isActive);
+            if (isActive) link.setAttribute("aria-current", "page");
+            else link.removeAttribute("aria-current");
+          });
+        }
+
+        window.addEventListener("hashchange", setActive);
+        setActive();
+      })();
+    </script>
+  </body>
+</html>
